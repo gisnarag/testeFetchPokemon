@@ -3,7 +3,14 @@
 @theme {
   --color-*: initial;
   --color-white: #ffffff;
-  --color-pink-light: #FFB6C1;
-  --color-pink: #FFC0CB;
-  --color-pink-dark: #FF69B4;
+  --color-yellow-light: #dbc170;
+  --color-yellow: #b8952e;
+  --color-yellow-dark: #846f2e;
+  --color-gray-600: #2e2c30;
+  --color-gray-700: #232225;
+  --color-gray-800: #19181b;
+  --color-gray-900: #050505;
+  --color-red: #ff5000;
+
+  --font-game: "Orbitron", sans-serif;
 }

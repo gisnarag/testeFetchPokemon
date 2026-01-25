@@ -1,7 +1,7 @@
-import { pokemonConfig } from "./pokemon-config";
+import { pokemonConfig } from "../utils/pokemon-config";
 
-export async function fetchPokemon() {
-    const get = await fetch(`${pokemonConfig.baseURL}`, {
+export async function fetchPokemon(pokemonName: string) {
+    const get = await fetch(`${pokemonConfig.baseURL}pokemon/${pokemonName}`, {
         method: 'GET',
         headers: {
             "Content-type": "application/json",
@@ -11,6 +11,6 @@ export async function fetchPokemon() {
         throw new Error("Não foi possível buscar o pokemon")
     }
     const data = await get.json()
-    console.log(data)
+
     return data;
 }
